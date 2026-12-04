@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Flower garden</title>
+  <style>
+    html, body { height: 100%; margin: 0; }
+    body {
+      font-family: Georgia, serif;
+      display: flex; align-items: center; justify-content: center;
+      background: #fff0f5;
+    }
+    svg.bg { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; }
+    .card {
+      background: rgba(255, 255, 255, 0.88);
+      padding: 40px 64px; border-radius: 20px; text-align: center;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+    }
+    button {
+      background: #d81b60;
+      color: white; border: none; padding: 14px 36px;
+      font-size: 18px; border-radius: 30px; cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <svg class="bg" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <pattern id="flower" width="120" height="120" patternUnits="userSpaceOnUse">
+        <g transform="translate(60 60)">
+          <ellipse cx="0" cy="-16" rx="9" ry="16" fill="#f48fb1"/>
+          <ellipse cx="0" cy="-16" rx="9" ry="16" fill="#f48fb1" transform="rotate(72)"/>
+          <ellipse cx="0" cy="-16" rx="9" ry="16" fill="#f48fb1" transform="rotate(144)"/>
+          <ellipse cx="0" cy="-16" rx="9" ry="16" fill="#f48fb1" transform="rotate(216)"/>
+          <ellipse cx="0" cy="-16" rx="9" ry="16" fill="#f48fb1" transform="rotate(288)"/>
+          <circle r="7" fill="#ffd54f"/>
+        </g>
+        <circle cx="0" cy="0" r="5" fill="#a5d6a7"/>
+        <circle cx="120" cy="120" r="5" fill="#a5d6a7"/>
+      </pattern>
+    </defs>
+    <rect width="100%" height="100%" fill="url(#flower)"/>
+  </svg>
+
+  <div class="card">
+    <h1>Welcome to the flower garden</h1>
+    <p>Version 1</p>
+    <button>More</button>
+  </div>
+</body>
+</html>
