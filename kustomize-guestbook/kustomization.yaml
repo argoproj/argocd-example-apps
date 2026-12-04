@@ -6,7 +6,7 @@ resources:
 
 images:
   - name: gcr.io/heptio-images/ks-guestbook-demo
-    newName: nginx
+    newName: docker.io/library/nginx
     newTag: 1.27-alpine
 
 apiVersion: kustomize.config.k8s.io/v1beta1
