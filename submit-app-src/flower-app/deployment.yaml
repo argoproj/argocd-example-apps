@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: flower-app:v1
+          image: flower-app:v2
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 80
