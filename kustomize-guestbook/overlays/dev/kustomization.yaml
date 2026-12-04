@@ -9,5 +9,5 @@ commonLabels:
   env: dev
 
 replicas:
-  - name: kustomize-guestbook-ui
+  - name: guestbook-ui
     count: 1
