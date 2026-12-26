@@ -1,0 +1,20 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: argocd-config
+  namespace: argocd
+spec:
+  project: platform
+  source:
+    repoURL: 'https://github.com/Be4rCl4w/argocd-example-apps'
+    targetRevision: topic-11-projects
+    path: argocd-config
+  syncPolicy:
+    automated:
+      selfHeal: true
+      prune: true
+    syncOptions:
+      - ServerSideApply=true
+  destination:
+    server: 'https://kubernetes.default.svc'
+    namespace: argocd

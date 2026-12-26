@@ -1,0 +1,15 @@
+---
+apiVersion: bitnami.com/v1alpha1
+kind: SealedSecret
+metadata:
+  creationTimestamp: null
+  name: guestbook-db
+  namespace: dev
+spec:
+  encryptedData:
+    password: AgAIvVVrufuF1IQhRcgdHH/gMZrQQ1BQPjiCsZkPutiH7T7YptBLKPKXCGdRc3dlGw5ubLX7HDym+WyDhPSnefPAt/h34vBg532UvEgYwvXGCBZdmgKHRm0bwlo/Oqib2t/4W7LfkF86iCLPdOSvj4RedpHV82fiiwHa8OjL8MC6/gBMWu0p5GsjKK4A0Ns1dLgdPlZi7FNMIK1vGMeHL0FjujfTpX1dOkIohVmvPpmobWzIshJXEzKsHrpbOUvdKq5NZf86mNJqlOqiiMF8zzFoVvgY5sVbaJCvHH3MH/Up/0ZS4nCChff8H6Xj9d8Yj83yrMC6yK+jlzUiefjqnVbeM38FvFtWU/8pq92wlmWxhNmn5onH4+i+99jTO9IJBi6CdgbS3yLhxQVC/iLDx2SI+Q2QahJl5WpeQ7b78TVIoLP4F5HuI36fN8SLCRp9y9hO0vYAr7l1OYy2EjWd/6wyQAS6DCMGkmkpRaRe2VQ7Lr/Ujd24eQ7O8x8pYp4ab0HNXcN4JEtDE/9HFhwSg+cksDedNVXtS4vayhxxEKV+ijcvXTQc6TaJumbfNVF3zkw15X6Wr3PkFvbzlbPTq13MnGIAvwEoSQrp3pkGbxutBu03RpUyGQDGEREpfuWp+O9IIVdhKsFr+YuAu9C79UpNZ5gI1EG8MpifC7CxcyjueWdMn31yPL4jxo5pUDAnB2OSwDTu37yyry9DYyM=
+  template:
+    metadata:
+      creationTimestamp: null
+      name: guestbook-db
+      namespace: dev
