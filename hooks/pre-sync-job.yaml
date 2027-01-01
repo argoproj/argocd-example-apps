@@ -1,7 +1,7 @@
 apiVersion: batch/v1
 kind: Job
 metadata:
-  name: db-migration
+  name: db-migrate
   annotations:
     argocd.argoproj.io/hook: PreSync
     argocd.argoproj.io/hook-delete-policy: BeforeHookCreation
@@ -10,7 +10,7 @@ spec:
     spec:
       containers:
         - name: migration
-          image: busybox:1.36
+          image: alpine:3.20
           command: ["sleep 5"]
       restartPolicy: Never
   # Number of retries before marking the Job as failed
